@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "colossalblade",
+  "version": "1.0.0",
+  "name": "Colossal Fire Blade",
+  "description": "Adds a colossal sword with a vertical fire slash on right-click.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.colossalblade.ColossalBladeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
